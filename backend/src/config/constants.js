@@ -1,0 +1,47 @@
+// constants.js
+module.exports = {
+  ROLES: {
+    PARTICIPANT: "participant",
+    ORGANIZER: "organizer",
+    ADMIN: "admin",
+  },
+  REGISTRATION_STATUS: {
+    ACTIVE: "active",
+    CANCELLED: "cancelled",
+    CHECKED_IN: "checked_in",
+  },
+  ATTENDANCE_STATUS: {
+    ABSENT: "absent",
+    PRESENT: "present",
+  },
+  REQUEST_STATUS: {
+    PENDING: "pending",
+    APPROVED: "approved",
+    REJECTED: "rejected",
+  },
+  EVENT_CATEGORIES: [
+    "Workshop",
+    "Seminar",
+    "Webinar",
+    "Hackathon",
+    "Competition",
+    "Conference",
+    "Meetup",
+    "Other",
+  ],
+  AUDIT_ACTIONS: {
+    USER_LOGIN: "USER_LOGIN",
+    USER_REGISTER: "USER_REGISTER",
+    EVENT_CREATED: "EVENT_CREATED",
+    EVENT_UPDATED: "EVENT_UPDATED",
+    EVENT_DELETED: "EVENT_DELETED",
+    REGISTRATION_CREATED: "REGISTRATION_CREATED",
+    REGISTRATION_CANCELLED: "REGISTRATION_CANCELLED",
+    ATTENDANCE_CHECKED_IN: "ATTENDANCE_CHECKED_IN",
+    ORGANIZER_REQUEST_SUBMITTED: "ORGANIZER_REQUEST_SUBMITTED",
+    ORGANIZER_REQUEST_APPROVED: "ORGANIZER_REQUEST_APPROVED",
+    ORGANIZER_REQUEST_REJECTED: "ORGANIZER_REQUEST_REJECTED",
+    USER_UPDATED: "USER_UPDATED",
+    USER_DELETED: "USER_DELETED",
+  },
+};

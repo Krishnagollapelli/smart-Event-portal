@@ -1,0 +1,11 @@
+PORT=5000
+MONGODB_URI=mongodb+srv://Krishna:<db_password>@cluster0.gcpoahl.mongodb.net/smart-event-portal?retryWrites=true&w=majority&appName=Cluster0
+JWT_SECRET=your_super_secret_jwt_key_change_this
+JWT_EXPIRES_IN=7d
+EMAIL_HOST=smtp.gmail.com
+EMAIL_PORT=587
+EMAIL_USER=your@email.com
+EMAIL_PASS=your_app_password
+CLIENT_URL=http://localhost:5173
+SUPER_ADMIN_EMAIL=admin@portal.com
+SUPER_ADMIN_PASSWORD=Admin@123
